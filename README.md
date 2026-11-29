@@ -7,7 +7,7 @@
 </p>
 
 <h1 align="center">Hi 👋, I'm Khai</h1>
-<h3 align="center">Business Analytics Student | Aspiring Business Analyst</h3>
+<h3 align="center">Applied Finance & FinTech Student | Aspiring Business Analyst</h3>
 
 <p align="center">
   Turning business questions into data pipelines, dashboards, and decision-support analysis.<br/>
@@ -25,7 +25,7 @@
 
 ```yaml
 khai:
-  education: "Bachelor of Business – Business Analytics, Western Sydney University"
+  education: "Bachelor of Business – Applied Finance & FinTech, Western Sydney University"
   gpa: "3.6 / 4.0"
   philosophy: "Bridging business questions with data-driven answers"
   focus:
