@@ -130,7 +130,7 @@ Simulation demo using an in-process mock target and synthetic data; generated pa
   <table>
     <tr>
       <td width="55%" align="center" valign="middle">
-        <img src="https://raw.githubusercontent.com/Faewon/Faewon/output/profile-3d-contrib/profile-night-green.svg?v=20261130" alt="Khai's 3D GitHub contribution calendar" width="100%" />
+        <img src="https://raw.githubusercontent.com/Faewon/Faewon/output/profile-3d-contrib/profile-night-green.svg?v=b3b9608" alt="Khai's 3D GitHub contribution calendar" width="100%" />
       </td>
       <td width="45%" align="center" valign="middle">
         <img src="https://github-stats-extended.vercel.app/api?username=Faewon&show_icons=true&theme=vue-dark&hide_border=true&border_radius=10&count_private=true&disable_animations=true&v=20261130" alt="Khai's GitHub activity statistics" width="100%" />
