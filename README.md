@@ -51,59 +51,21 @@ khai:
 
 ### 💼 Featured Projects
 
-#### 🏦 [Mortgage Application Analytics & Underwriting Workflow Prototype](https://github.com/Faewon/CreditRisk-LoanDefault-PredictionEngine)
-
-**Business question:** How can public mortgage data support application-decision analysis and a proposed underwriting workflow?
-
-- **Data & ML:** ~**2.78 million HMDA records** integrated with FRED macroeconomic and FDIC banking data via a Bronze → Silver → Gold pipeline, paired with XGBoost classification and macro stress testing.
-- **BI & BA Deliverables:** **5-page Power BI dashboard** (exposure, segmentation, macro trends, scenarios, model performance) + full **BRD, As-Is/To-Be BPMN, DFDs, User Stories, and RACI**.
-
-> Portfolio prototype: documented model target is application denial rather than observed loan default; workflow benefits and stress scenarios represent modeled outcomes.
-
-**Stack & Deliverables:** `Python` `XGBoost` `Power BI` `BRD` `BPMN 2.0` `RACI`
-
-[📂 Repository](https://github.com/Faewon/CreditRisk-LoanDefault-PredictionEngine) · [📊 Dashboard Gallery](https://github.com/Faewon/CreditRisk-LoanDefault-PredictionEngine/tree/main/B.%20ML%20%26%20Analytics/dashboard) · [📋 BA Artifacts](https://github.com/Faewon/CreditRisk-LoanDefault-PredictionEngine/tree/main/C.%20BA%20Artifacts)
-
----
+#### 🏦 [Mortgage Application Analytics & Underwriting Workflow](https://github.com/Faewon/CreditRisk-LoanDefault-PredictionEngine)
+- **Scope:** Medallion pipeline on **2.78M HMDA** + FRED/FDIC records, XGBoost application-denial & macro stress-testing prototype, **5-page Power BI** suite, and full **BRD, BPMN 2.0, DFD, User Stories & RACI** *(modeled portfolio prototype)*.
+- **Stack:** `Python` `XGBoost` `Power BI` `BRD` `BPMN 2.0` · [📂 Repo](https://github.com/Faewon/CreditRisk-LoanDefault-PredictionEngine) · [📊 Dashboards](https://github.com/Faewon/CreditRisk-LoanDefault-PredictionEngine/tree/main/B.%20ML%20%26%20Analytics/dashboard) · [📋 BA Artifacts](https://github.com/Faewon/CreditRisk-LoanDefault-PredictionEngine/tree/main/C.%20BA%20Artifacts)
 
 #### 🤖 [ITBA Agent Skills & Local MCP Suite](https://github.com/Faewon/itba-agent-skills)
+- **Scope:** Zero-dependency **31-skill BABOK v3** suite (124 EN/VI/ZH/JA skills), unified CLI + NPX installer, **8-tool local MCP server**, Quality Scorecard, and **Jira/Linear/Confluence/Notion/RTM/Office** exporters.
+- **Stack:** `Python` `MCP` `BABOK v3` `RTM` `Jira / Confluence` · [📂 Repo](https://github.com/Faewon/itba-agent-skills) · [📘 Docs](https://github.com/Faewon/itba-agent-skills/blob/main/docs/README.md)
 
-**Business question:** How can enterprise IT Business Analysis deliverables be standardized and accelerated across multi-agent AI workflows?
+#### 🛡️ [AIGIS — FinTech Adversarial Simulation & Telemetry](https://github.com/Faewon/AIGIS)
+- **Scope:** Multi-agent simulation over **1M synthetic telemetry records** (SQLite WAL) testing FinTech logic flaws (TOCTOU, BOLA/IDOR) with FastAPI, SQL root-cause analysis, and seeded replay *(in-process mock target)*.
+- **Stack:** `Python` `FastAPI` `SQLite` `asyncio` · [📂 Repo](https://github.com/Faewon/AIGIS) · [🏗️ Architecture](https://github.com/Faewon/AIGIS/blob/main/docs/architecture.md) · [🎬 Demo](https://github.com/Faewon/AIGIS/blob/main/docs/demo.md) · [📈 Benchmarks](https://github.com/Faewon/AIGIS/blob/main/docs/backend-reliability.md)
 
-- **Architecture:** Zero-dependency **31-skill BABOK v3** suite (124 skills across EN/VI/ZH/JA), unified CLI + NPX installer, and an **8-tool local MCP server**.
-- **Enterprise Automation:** Built-in Quality Scorecard and exporters for **Jira, Linear, Confluence, Notion, RTM, HTML, and Office** documents.
-
-**Stack & Standards:** `Python` `MCP` `BABOK v3` `CLI` `RTM` `Jira / Confluence`
-
-[📂 Repository](https://github.com/Faewon/itba-agent-skills) · [📘 Docs Overview](https://github.com/Faewon/itba-agent-skills/blob/main/docs/README.md)
-
----
-
-#### 🛡️ [AIGIS — Adversarial Intelligence for Generative Immunity & Security](https://github.com/Faewon/AIGIS)
-
-**Business question:** How can telemetry analysis and adversarial simulations help investigate FinTech business-logic flaws and evaluate proposed mitigations?
-
-- **Simulation & Data:** Multi-agent orchestration over **1 million synthetic telemetry records** (SQLite WAL), testing concurrency/race flaws (TOCTOU, BOLA/IDOR) with FastAPI and an interactive ops dashboard.
-- **Reproducible Evidence:** Seeded simulations, persisted run replay, SQL-based root-cause analysis, and documented classifier benchmarks.
-
-> Simulation demo using an in-process mock target and synthetic data; generated patches are reference templates, and rollout stages are previews.
-
-**Stack & Methods:** `Python` `FastAPI` `SQLite` `asyncio` `Multi-Agent Simulation` `Root-Cause Analysis`
-
-[📂 Repository](https://github.com/Faewon/AIGIS) · [🏗️ Architecture](https://github.com/Faewon/AIGIS/blob/main/docs/architecture.md) · [🎬 Demo Guide](https://github.com/Faewon/AIGIS/blob/main/docs/demo.md) · [📈 Benchmarks](https://github.com/Faewon/AIGIS/blob/main/docs/backend-reliability.md)
-
----
-
-#### 🚲 [TNBike — Order Automation & Dealer Analytics](https://github.com/Faewon/DataExplorers2026V2-Aura-Farmers)
-
-**Business question:** How can a bicycle distributor automate order processing and identify dealer-retention opportunities?
-
-- **Solution & Analytics:** Email/PDF order ingestion with Airflow, a PostgreSQL Medallion warehouse, **6 Power BI dashboards**, RFM segmentation, cohort retention, and demand forecasting.
-- **Result:** **1,132 / 1,132 emails processed successfully** in the hackathon dataset (**3rd Prize**).
-
-**Stack & Methods:** `PostgreSQL` `Airflow` `Python` `Power BI` `DAX` `Docker` `RFM` `Cohort Analysis`
-
-[📂 Repository](https://github.com/Faewon/DataExplorers2026V2-Aura-Farmers) · [📊 Dashboard Gallery](https://github.com/Faewon/DataExplorers2026V2-Aura-Farmers/tree/main/B.%20Dashboards%20v%C3%A0%20Insights/dashboard) · [📄 Project Report](https://github.com/Faewon/DataExplorers2026V2-Aura-Farmers/blob/main/Report_AuraFarmers_DataExplorersV2.pdf)
+#### 🚲 [TNBike — Order Automation & Dealer Analytics](https://github.com/Faewon/DataExplorers2026V2-Aura-Farmers) *(🥉 3rd Prize)*
+- **Scope:** Automated Email/PDF ingestion (**1,132 / 1,132 emails**), Airflow + PostgreSQL Medallion warehouse, **6 Power BI dashboards**, RFM segmentation, cohort retention, and demand forecasting.
+- **Stack:** `PostgreSQL` `Airflow` `Python` `Power BI` `DAX` `Docker` · [📂 Repo](https://github.com/Faewon/DataExplorers2026V2-Aura-Farmers) · [📊 Dashboards](https://github.com/Faewon/DataExplorers2026V2-Aura-Farmers/tree/main/B.%20Dashboards%20v%C3%A0%20Insights/dashboard) · [📄 Report](https://github.com/Faewon/DataExplorers2026V2-Aura-Farmers/blob/main/Report_AuraFarmers_DataExplorersV2.pdf)
 
 ---
 
