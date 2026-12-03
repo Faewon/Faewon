@@ -52,18 +52,22 @@ khai:
 <h3><img src="https://api.iconify.design/lucide/folder-git-2.svg?color=%2338BDF8" width="18" align="absmiddle" /> Featured Projects</h3>
 
 <h4><img src="https://api.iconify.design/lucide/landmark.svg?color=%2338BDF8" width="16" align="absmiddle" /> <a href="https://github.com/Faewon/CreditRisk-LoanDefault-PredictionEngine">Mortgage Application Analytics & Underwriting Workflow</a></h4>
+
 - **Scope:** Medallion pipeline on **2.78M HMDA** + FRED/FDIC records, XGBoost application-denial & macro stress-testing prototype, **5-page Power BI** suite, and full **BRD, BPMN 2.0, DFD, User Stories & RACI** *(modeled portfolio prototype)*.
 - **Stack:** `Python` `XGBoost` `Power BI` `BRD` `BPMN 2.0` · [Repo](https://github.com/Faewon/CreditRisk-LoanDefault-PredictionEngine) · [Dashboards](https://github.com/Faewon/CreditRisk-LoanDefault-PredictionEngine/tree/main/B.%20ML%20%26%20Analytics/dashboard) · [BA Artifacts](https://github.com/Faewon/CreditRisk-LoanDefault-PredictionEngine/tree/main/C.%20BA%20Artifacts)
 
 <h4><img src="https://api.iconify.design/lucide/bot.svg?color=%2338BDF8" width="16" align="absmiddle" /> <a href="https://github.com/Faewon/itba-agent-skills">ITBA Agent Skills & Local MCP Suite</a></h4>
+
 - **Scope:** Zero-dependency **31-skill BABOK v3** suite (124 EN/VI/ZH/JA skills), unified CLI + NPX installer, **8-tool local MCP server**, Quality Scorecard, and **Jira/Linear/Confluence/Notion/RTM/Office** exporters.
 - **Stack:** `Python` `MCP` `BABOK v3` `RTM` `Jira / Confluence` · [Repo](https://github.com/Faewon/itba-agent-skills) · [Docs](https://github.com/Faewon/itba-agent-skills/blob/main/docs/README.md)
 
 <h4><img src="https://api.iconify.design/lucide/shield-check.svg?color=%2338BDF8" width="16" align="absmiddle" /> <a href="https://github.com/Faewon/AIGIS">AIGIS — FinTech Adversarial Simulation & Telemetry</a></h4>
+
 - **Scope:** Multi-agent simulation over **1M synthetic telemetry records** (SQLite WAL) testing FinTech logic flaws (TOCTOU, BOLA/IDOR) with FastAPI, SQL root-cause analysis, and seeded replay *(in-process mock target)*.
 - **Stack:** `Python` `FastAPI` `SQLite` `asyncio` · [Repo](https://github.com/Faewon/AIGIS) · [Architecture](https://github.com/Faewon/AIGIS/blob/main/docs/architecture.md) · [Demo](https://github.com/Faewon/AIGIS/blob/main/docs/demo.md) · [Benchmarks](https://github.com/Faewon/AIGIS/blob/main/docs/backend-reliability.md)
 
 <h4><img src="https://api.iconify.design/lucide/bike.svg?color=%2338BDF8" width="16" align="absmiddle" /> <a href="https://github.com/Faewon/DataExplorers2026V2-Aura-Farmers">TNBike — Order Automation & Dealer Analytics</a> <em>(3rd Prize)</em></h4>
+
 - **Scope:** Automated Email/PDF ingestion (**1,132 / 1,132 emails**), PostgreSQL Medallion warehouse, **6 Power BI dashboards**, RFM segmentation, cohort retention, and demand forecasting.
 - **Stack:** `PostgreSQL` `Python` `Power BI` `DAX` `Docker` · [Repo](https://github.com/Faewon/DataExplorers2026V2-Aura-Farmers) · [Dashboards](https://github.com/Faewon/DataExplorers2026V2-Aura-Farmers/tree/main/B.%20Dashboards%20v%C3%A0%20Insights/dashboard) · [Report](https://github.com/Faewon/DataExplorers2026V2-Aura-Farmers/blob/main/Report_AuraFarmers_DataExplorersV2.pdf)
 
