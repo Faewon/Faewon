@@ -100,12 +100,12 @@ khai:
   <table>
     <tr>
       <td width="55%" align="center" valign="middle">
-        <img src="https://raw.githubusercontent.com/Faewon/Faewon/output/profile-3d-contrib/profile-night-green.svg?v=b3b9608" alt="Khai's 3D GitHub contribution calendar" width="100%" />
+        <img src="https://raw.githubusercontent.com/Faewon/Faewon/output/profile-3d-contrib/profile-night-green.svg?v=20261203" alt="Khai's 3D GitHub contribution calendar" width="100%" />
       </td>
       <td width="45%" align="center" valign="middle">
-        <img src="https://github-stats-extended.vercel.app/api?username=Faewon&show_icons=true&theme=vue-dark&hide_border=true&border_radius=10&count_private=true&disable_animations=true&v=20261130" alt="Khai's GitHub activity statistics" width="100%" />
+        <img src="https://github-stats-extended.vercel.app/api?username=Faewon&show_icons=true&theme=vue-dark&hide_border=true&border_radius=10&count_private=true&disable_animations=true&v=20261203" alt="Khai's GitHub activity statistics" width="100%" />
         <br/><br/>
-        <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Faewon&theme=vue-dark&hide_border=true&border_radius=10&card_width=495&langs_count=3&v=20261130" alt="Most-used languages across Khai's GitHub repositories" width="100%" />
+        <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Faewon&theme=vue-dark&hide_border=true&border_radius=10&card_width=495&langs_count=3&v=20261203" alt="Most-used languages across Khai's GitHub repositories" width="100%" />
       </td>
     </tr>
   </table>
