@@ -44,8 +44,8 @@ khai:
 
 **Aug 2026 – Present** · Part-time · Vietnam · Remote
 
-- Collect and structure labor-market datasets covering statutory minimum wages, base salaries, and standard compensation metrics across multiple industries.
-- Source and catalog cost-of-living data, including essential food baskets, housing, and healthcare prices, within research deadlines.
+- Collect, label, and clean labor-market datasets in MS Excel and Google Sheets covering statutory minimum wages, base salaries, and standard compensation metrics across multiple industries.
+- Source and catalog real-time cost-of-living entries—including essential food baskets, housing, and healthcare prices—from online markets and local-language sources to inform quarterly living wage calculations within strict research deadlines.
 
 ---
 
@@ -53,13 +53,18 @@ khai:
 
 <h4><img src="https://api.iconify.design/lucide/landmark.svg?color=%2338BDF8" width="16" align="absmiddle" /> <a href="https://github.com/Faewon/CreditRisk-LoanDefault-PredictionEngine">Mortgage Application Analytics & Underwriting Workflow</a></h4>
 
-- **Scope:** Medallion pipeline on **2.78M HMDA** + FRED/FDIC records, XGBoost application-denial & macro stress-testing prototype, **5-page Power BI** suite, and full **BRD, BPMN 2.0, DFD, User Stories & RACI** *(modeled portfolio prototype)*.
-- **Stack:** `Python` `XGBoost` `Power BI` `BRD` `BPMN 2.0` · [Repo](https://github.com/Faewon/CreditRisk-LoanDefault-PredictionEngine) · [Dashboards](https://github.com/Faewon/CreditRisk-LoanDefault-PredictionEngine/tree/main/B.%20ML%20%26%20Analytics/dashboard) · [BA Artifacts](https://github.com/Faewon/CreditRisk-LoanDefault-PredictionEngine/tree/main/C.%20BA%20Artifacts)
+- **Scope:** Medallion pipeline on **2.78M HMDA** + FRED/FDIC records, XGBoost application-denial model (**AUC 0.9973**) & macro stress-testing prototype, **5-page Power BI** suite, **Tableau Public** data story, and full **BRD, BPMN 2.0, DFD, User Stories & RACI** *(modeled portfolio prototype)*.
+- **Stack:** `Python` `XGBoost` `Power BI` `Tableau` `BRD` `BPMN 2.0` · [Repo](https://github.com/Faewon/CreditRisk-LoanDefault-PredictionEngine) · [Dashboards](https://github.com/Faewon/CreditRisk-LoanDefault-PredictionEngine/tree/main/B.%20ML%20%26%20Analytics/dashboard) · [BA Artifacts](https://github.com/Faewon/CreditRisk-LoanDefault-PredictionEngine/tree/main/C.%20BA%20Artifacts)
 
 <h4><img src="https://api.iconify.design/lucide/bot.svg?color=%2338BDF8" width="16" align="absmiddle" /> <a href="https://github.com/Faewon/itba-agent-skills">ITBA Agent Skills & Local MCP Suite</a></h4>
 
-- **Scope:** Zero-dependency **31-skill BABOK v3** suite (124 EN/VI/ZH/JA skills), unified CLI + NPX installer, **8-tool local MCP server**, Quality Scorecard, and **Jira/Linear/Confluence/Notion/RTM/Office** exporters.
-- **Stack:** `Python` `MCP` `BABOK v3` `RTM` `Jira / Confluence` · [Repo](https://github.com/Faewon/itba-agent-skills) · [Docs](https://github.com/Faewon/itba-agent-skills/blob/main/docs/README.md)
+- **Scope:** Zero-dependency **31-skill BABOK v3** suite (124 EN/VI/ZH/JA packages, 286 structured rules), unified CLI + NPX installer, **8-tool local MCP server**, Quality Scorecard, and **Jira/Linear/Confluence/Notion/RTM/Office** exporters.
+- **Stack:** `Python` `MCP` `BABOK v3` `RTM` `Jira / Confluence` · [Repo](https://github.com/Faewon/itba-agent-skills) · [Live Catalog](https://faewon.github.io/itba-agent-skills/) · [Docs](https://github.com/Faewon/itba-agent-skills/blob/main/docs/README.md)
+
+<h4><img src="https://api.iconify.design/lucide/smartphone.svg?color=%2338BDF8" width="16" align="absmiddle" /> <a href="https://github.com/Faewon/eKYC-Prototype">eKYC-Prototype — Digital Banking Account Opening & Ops Portal</a></h4>
+
+- **Scope:** Interactive client-side retail banking prototype connecting **Mobile eKYC onboarding** and a **Back-Office Operations Portal** with a live Rule Engine, RBAC/SoD controls, audit logs, and automated CI checks.
+- **Stack:** `HTML/CSS/JS` `Rule Engine` `RBAC / SoD` `BA Prototyping` · [Repo](https://github.com/Faewon/eKYC-Prototype) · [Live Demo](https://faewon.github.io/eKYC-Prototype/)
 
 <h4><img src="https://api.iconify.design/lucide/shield-check.svg?color=%2338BDF8" width="16" align="absmiddle" /> <a href="https://github.com/Faewon/AIGIS">AIGIS — FinTech Adversarial Simulation & Telemetry</a></h4>
 
@@ -68,8 +73,8 @@ khai:
 
 <h4><img src="https://api.iconify.design/lucide/bike.svg?color=%2338BDF8" width="16" align="absmiddle" /> <a href="https://github.com/Faewon/DataExplorers2026V2-Aura-Farmers">TNBike — Order Automation & Dealer Analytics</a> <em>(3rd Prize)</em></h4>
 
-- **Scope:** Automated Email/PDF ingestion (**1,132 / 1,132 emails**), PostgreSQL Medallion warehouse, **6 Power BI dashboards**, RFM segmentation, cohort retention, and demand forecasting.
-- **Stack:** `PostgreSQL` `Python` `Power BI` `DAX` `Docker` · [Repo](https://github.com/Faewon/DataExplorers2026V2-Aura-Farmers) · [Dashboards](https://github.com/Faewon/DataExplorers2026V2-Aura-Farmers/tree/main/B.%20Dashboards%20v%C3%A0%20Insights/dashboard) · [Report](https://github.com/Faewon/DataExplorers2026V2-Aura-Farmers/blob/main/Report_AuraFarmers_DataExplorersV2.pdf)
+- **Scope:** Automated Email/PDF ingestion (**1,132 / 1,132 emails**), PostgreSQL Medallion warehouse (25,754 Gold rows), **6 Power BI dashboards**, pure-DAX RFM & cohort retention, and Q2 demand forecasting.
+- **Stack:** `PostgreSQL` `Airflow` `Python` `Power BI` `DAX` `Docker` · [Repo](https://github.com/Faewon/DataExplorers2026V2-Aura-Farmers) · [Dashboards](https://github.com/Faewon/DataExplorers2026V2-Aura-Farmers/tree/main/B.%20Dashboards%20and%20Insights/dashboard) · [Report](https://github.com/Faewon/DataExplorers2026V2-Aura-Farmers/blob/main/Report_AuraFarmers_DataExplorersV2.pdf)
 
 ---
 
